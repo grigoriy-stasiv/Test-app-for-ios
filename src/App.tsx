@@ -81,7 +81,8 @@ export default function App() {
           </div>
           <div style={styles.statBox}>
             <span style={styles.statLabel}>Середній дохід</span>
-            <span style={{...styles.statValue, color: '#007AFF'}}>{averageIncome.toFixed(0).toLocaleString('uk-UA')} ₴</span>
+            <span style={{...styles.statValue, color: '#007AFF'}}>{Math.round(averageIncome).toLocaleString('uk-UA')} ₴</span>
+
           </div>
         </div>
 
