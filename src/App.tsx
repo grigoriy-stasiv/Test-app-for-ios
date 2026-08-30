@@ -188,7 +188,7 @@ const handleEdit = (item: IncomeItem) => {
       required
     />
   </div>
-  <div style={{ flex: 1 }}>
+  <div style={{ flex: 0.7 }}>
     <label style={{ display: 'block', fontSize: '12px', color: '#666', marginBottom: '4px' }}>Скільки днів працював:</label>
     <input 
       type="number" 
