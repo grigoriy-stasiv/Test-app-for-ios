@@ -168,8 +168,7 @@ const handleEdit = (item: IncomeItem) => {
             />
             <select 
               value={category} 
-              onChange={(e) => setCategory(e.target.value)}
-              style={styles.select}
+              style={{ ...styles.select, flex: 1.4 }}
             >
               <option value="💼 Зарплата">💼 Зарплата</option>
               <option value="💻 Ліс">💻 Ліс</option>
@@ -179,7 +178,7 @@ const handleEdit = (item: IncomeItem) => {
             </select>
           </div>
 <div style={{ display: 'flex', gap: '12px', marginBottom: '15px' }}>
-  <div style={{ flex: 1 }}>
+  <div style={{ flex: '1 1 140px' }}>
     <label style={{ display: 'block', fontSize: '12px', color: '#666', marginBottom: '4px' }}>Дата початку проєкту:</label>
     <input 
       type="date" 
