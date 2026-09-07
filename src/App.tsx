@@ -168,6 +168,7 @@ const handleEdit = (item: IncomeItem) => {
             />
             <select 
               value={category} 
+              onChange={(e) => setCategory(e.target.value)}
               style={{ ...styles.select, flex: 1.4 }}
             >
               <option value="💼 Зарплата">💼 Зарплата</option>
